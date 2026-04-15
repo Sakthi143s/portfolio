@@ -46,6 +46,15 @@ export const SkillsRadar: React.FC = () => {
   };
 
   const options = {
+    layout: {
+      padding: {
+        top: 30,
+        bottom: 30,
+        left: 50,
+        right: 50
+      }
+    },
+    maintainAspectRatio: false,
     scales: {
       r: {
         angleLines: {
@@ -58,7 +67,7 @@ export const SkillsRadar: React.FC = () => {
           color: '#e2e8f0',
           font: {
             family: "'Fira Code', monospace",
-            size: 12
+            size: window.innerWidth < 768 ? 9 : 12
           }
         },
         min: 0,
@@ -105,7 +114,8 @@ export const SkillsRadar: React.FC = () => {
           style={{ 
             width: '100%', 
             maxWidth: '600px', 
-            padding: '2rem',
+            height: '400px',
+            padding: '1rem',
             position: 'relative'
           }}
         >
